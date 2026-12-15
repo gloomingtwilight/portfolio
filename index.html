@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abha Dhandre — Portfolio | AbhaOS 7</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231c6bd4' stroke='%23ffffff' stroke-width='2'/%3E%3Cpath d='M4 20c5-3 12-3 24 0v8H4z' fill='%234aa832'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23ffd9ec'/%3E%3C/svg%3E" />
+  <meta name="description"
+    content="Personal portfolio of Abha Dhandre — Computer Science & Business Systems undergraduate, Full-Stack Developer, and multi-hackathon winner." />
+
+  <!-- Fonts: Retro display serif + crisp modern UI sans + pixel & mono accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-workspace">Skip to portfolio content</a>
+
+  <!-- Live region for accessible mode/copy/window announcements -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Desktop Wallpaper Backdrop -->
+  <div class="desktop-wallpaper" aria-hidden="true">
+    <div class="wallpaper-glint"></div>
+  </div>
+
+  <!-- Mobile Sticky Top Bar (< 860px) -->
+  <header class="mobile-topbar" aria-label="Mobile portfolio navigation">
+    <div class="mobile-topbar-row">
+      <div class="mobile-brand">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <div>
+          <span class="mobile-brand-name">Abha Dhandre</span>
+          <span class="mobile-brand-sub">CSBS • Full-Stack Developer</span>
+        </div>
+      </div>
+
+      <a class="mobile-resume-pill" href="./Abha_Dhandre_Resume_Updated.pdf" download="Abha_Dhandre_Resume_Updated.pdf"
+        aria-label="Download Résumé PDF">
+        ⬇ Resume PDF
+      </a>
+    </div>
+
+    <nav class="mobile-jump-nav" aria-label="Section shortcuts">
+      <a class="jump-pill" href="#win-welcome">Welcome</a>
+      <a class="jump-pill" href="#win-about">About</a>
+      <a class="jump-pill" href="#win-work">Work</a>
+      <a class="jump-pill" href="#win-resume">Resume</a>
+      <a class="jump-pill" href="#win-contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Desktop Top-Right Reset Control -->
+  <div class="desktop-utility">
+    <button type="button" class="gadget-reset-btn" id="reset-windows-btn"
+      title="Reset window positions to Welcome view">
+      Reset Desktop View
+    </button>
+  </div>
+
+  <!-- Desktop Shortcut Icons (Left Column on Desktop) -->
+  <nav class="desktop-icons" aria-label="Desktop shortcuts">
+    <button type="button" class="desktop-icon" data-open-window="welcome">
+      <span class="icon-art" aria-hidden="true">
+        <!-- Pixel CRT Sky Monitor -->
+        <svg viewBox="0 0 32 32" width="40" height="40" shape-rendering="crispEdges">
+          <rect x="3" y="3" width="26" height="20" fill="#d8dde6" stroke="#2c3e55" stroke-width="2" />
+          <rect x="6" y="6" width="20" height="14" fill="#2c7ce5" />
+          <rect x="6" y="15" width="20" height="5" fill="#4aa832" />
+          <rect x="9" y="8" width="4" height="2" fill="#ffffff" />
+          <rect x="17" y="9" width="5" height="2" fill="#ffd9ec" />
+          <rect x="11" y="23" width="10" height="3" fill="#aeb8c7" stroke="#2c3e55" stroke-width="1.5" />
+          <rect x="8" y="26" width="16" height="3" fill="#d8dde6" stroke="#2c3e55" stroke-width="1.5" />
+        </svg>
+      </span>
+      <span class="icon-label">Welcome.exe</span>
+    </button>
+
+    <button type="button" class="desktop-icon" data-open-window="about">
+      <span class="icon-art" aria-hidden="true">
+        <!-- Pixel Notepad / About -->
+        <svg viewBox="0 0 32 32" width="40" height="40" shape-rendering="crispEdges">
+          <rect x="6" y="4" width="20" height="24" fill="#fffdf6" stroke="#2c3e55" stroke-width="2" />
+          <rect x="6" y="4" width="20" height="5" fill="#3a86e8" />
+          <rect x="9" y="12" width="14" height="2" fill="#526a8a" />
+          <rect x="9" y="16" width="11" height="2" fill="#526a8a" />
+          <rect x="9" y="20" width="13" height="2" fill="#e0679b" />
+          <rect x="9" y="24" width="8" height="2" fill="#526a8a" />
+        </svg>
+      </span>
+      <span class="icon-label">About.txt</span>
+    </button>
+
+    <button type="button" class="desktop-icon" data-open-window="work">
+      <span class="icon-art" aria-hidden="true">
+        <!-- Pixel Golden Folder -->
+        <svg viewBox="0 0 32 32" width="40" height="40" shape-rendering="crispEdges">
+          <path d="M3 8h10l3 3h13v15H3z" fill="#ffd454" stroke="#5b4312" stroke-width="2" />
+          <rect x="4" y="12" width="24" height="13" fill="#ffe484" />
+          <rect x="6" y="14" width="20" height="2" fill="#fff5c0" />
+          <rect x="20" y="17" width="4" height="4" fill="#e85d99" />
+        </svg>
+      </span>
+      <span class="icon-label">Work</span>
+    </button>
+
+    <button type="button" class="desktop-icon" data-open-window="resume">
+      <span class="icon-art" aria-hidden="true">
+        <!-- Pixel Document / PDF -->
+        <svg viewBox="0 0 32 32" width="40" height="40" shape-rendering="crispEdges">
+          <path d="M6 3h14l6 6v20H6z" fill="#ffffff" stroke="#2c3e55" stroke-width="2" />
+          <path d="M20 3v6h6" fill="#dce8f8" stroke="#2c3e55" stroke-width="1.5" />
+          <rect x="9" y="12" width="14" height="5" fill="#d9385a" />
+          <rect x="11" y="14" width="10" height="1.5" fill="#ffffff" />
+          <rect x="9" y="20" width="13" height="2" fill="#6b809e" />
+          <rect x="9" y="24" width="9" height="2" fill="#6b809e" />
+        </svg>
+      </span>
+      <span class="icon-label">Resume.pdf</span>
+    </button>
+
+    <button type="button" class="desktop-icon" data-open-window="contact">
+      <span class="icon-art" aria-hidden="true">
+        <!-- Pixel Mail Envelope -->
+        <svg viewBox="0 0 32 32" width="40" height="40" shape-rendering="crispEdges">
+          <rect x="3" y="7" width="26" height="18" fill="#ffffff" stroke="#2c3e55" stroke-width="2" />
+          <path d="M4 8l12 9 12-9" fill="none" stroke="#2c7ce5" stroke-width="2" />
+          <rect x="21" y="18" width="5" height="4" fill="#f078ad" />
+        </svg>
+      </span>
+      <span class="icon-label">Contact.msg</span>
+    </button>
+  </nav>
+
+  <!-- Main Workspace containing the Windows -->
+  <main id="main-workspace" class="workspace" tabindex="-1">
+
+    <!-- ==================== 1. WELCOME WINDOW ==================== -->
+    <section id="win-welcome" class="aero-window is-open is-active" data-window="welcome"
+      aria-labelledby="title-welcome" style="left: 165px; top: 36px; width: 700px;">
+      <div class="window-titlebar" data-drag-handle>
+        <div class="titlebar-left">
+          <span class="titlebar-icon" aria-hidden="true">☀</span>
+          <h2 id="title-welcome" class="window-title">Welcome.exe — Abha Dhandre</h2>
+        </div>
+        <div class="window-controls">
+          <button type="button" class="win-btn win-min" data-minimize="welcome" aria-label="Minimize Welcome window"
+            title="Minimize">_</button>
+          <button type="button" class="win-btn win-max" data-maximize="welcome" aria-label="Maximize Welcome window"
+            title="Maximize">□</button>
+          <button type="button" class="win-btn win-close" data-close="welcome" aria-label="Close Welcome window"
+            title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="window-body welcome-body">
+        <div class="welcome-hero">
+          <div class="welcome-copy">
+            <div class="status-pill-row">
+              <span class="aero-pill">Open to Internships &amp; Entry-Level Roles</span>
+              <span class="pixel-badge">CSBS • CGPA 8.6/10</span>
+            </div>
+
+            <h1 class="hero-name">Abha Dhandre</h1>
+            <p class="hero-subtitle">
+              Computer Science &amp; Business Systems • Full-Stack Web Development • Data &amp; AI Fundamentals
+            </p>
+
+            <p class="hero-intro">
+              Third-year Computer Science &amp; Business Systems undergraduate building full-stack web and mobile apps,
+              rapid prototypes, and hackathon-winning solutions across civic, environmental, healthcare, and aviation
+              domains.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn-primary-aero" href="./Abha_Dhandre_Resume_Updated.pdf"
+                download="Abha_Dhandre_Resume_Updated.pdf">
+                <span aria-hidden="true">⬇</span> Download Resume (PDF)
+              </a>
+              <button type="button" class="btn-secondary-aero" data-open-window="work">
+                Explore Work &amp; Projects
+              </button>
+              <button type="button" class="btn-ghost-aero" data-open-window="contact">
+                Contact
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="welcome-stats" aria-label="Key highlights">
+          <div class="stat-tile">
+            <span class="stat-value">8.6 / 10</span>
+            <span class="stat-label">B.Tech CSBS CGPA</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">3× Winner</span>
+            <span class="stat-label">TECHELONS, BIT×Tadoba, Eng. Day</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">2× 2nd Runner-Up</span>
+            <span class="stat-label">HackGenX &amp; Wildhack 2026</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">Full-Stack Intern</span>
+            <span class="stat-label">Incubin Foundation (Jul–Sep 2026)</span>
+          </div>
+        </div>
+
+        <div class="quick-folder-strip" aria-label="Quick section links">
+          <span class="strip-label">Open Window:</span>
+          <button type="button" class="folder-chip" data-open-window="about">📄 About Me</button>
+          <button type="button" class="folder-chip" data-open-window="work">📁 Work &amp; Hackathons</button>
+          <button type="button" class="folder-chip" data-open-window="resume">📑 Interactive Résumé</button>
+          <button type="button" class="folder-chip" data-open-window="contact">✉️ Contact &amp; Links</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT WINDOW ==================== -->
+    <section id="win-about" class="aero-window" data-window="about" aria-labelledby="title-about"
+      style="left: 220px; top: 58px; width: 680px;">
+      <div class="window-titlebar" data-drag-handle>
+        <div class="titlebar-left">
+          <span class="titlebar-icon" aria-hidden="true">📄</span>
+          <h2 id="title-about" class="window-title">About.txt — Profile, Education &amp; Skills</h2>
+        </div>
+        <div class="window-controls">
+          <button type="button" class="win-btn win-min" data-minimize="about" aria-label="Minimize About window"
+            title="Minimize">_</button>
+          <button type="button" class="win-btn win-max" data-maximize="about" aria-label="Maximize About window"
+            title="Maximize">□</button>
+          <button type="button" class="win-btn win-close" data-close="about" aria-label="Close About window"
+            title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="window-body" id="about-content">
+        <!-- Populated cleanly from js/portfolio-data.js -->
+      </div>
+    </section>
+
+    <!-- ==================== 3. WORK WINDOW ==================== -->
+    <section id="win-work" class="aero-window" data-window="work" aria-labelledby="title-work"
+      style="left: 255px; top: 44px; width: 740px;">
+      <div class="window-titlebar" data-drag-handle>
+        <div class="titlebar-left">
+          <span class="titlebar-icon" aria-hidden="true">📁</span>
+          <h2 id="title-work" class="window-title">Work — Experience, Projects &amp; Hackathons</h2>
+        </div>
+        <div class="window-controls">
+          <button type="button" class="win-btn win-min" data-minimize="work" aria-label="Minimize Work window"
+            title="Minimize">_</button>
+          <button type="button" class="win-btn win-max" data-maximize="work" aria-label="Maximize Work window"
+            title="Maximize">□</button>
+          <button type="button" class="win-btn win-close" data-close="work" aria-label="Close Work window"
+            title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="window-body">
+        <div class="work-toolbar">
+          <p class="work-intro">
+            Verified experience, project summaries, and hackathon results. Optional links and extra slots are marked for
+            customization.
+          </p>
+          <div class="filter-tabs" role="tablist" aria-label="Filter work items">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true"
+              data-work-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false"
+              data-work-filter="projects">Projects</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false"
+              data-work-filter="experience">Experience</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false"
+              data-work-filter="hackathons">Hackathons</button>
+          </div>
+        </div>
+        <div id="work-content"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. RÉSUMÉ WINDOW ==================== -->
+    <section id="win-resume" class="aero-window" data-window="resume" aria-labelledby="title-resume"
+      style="left: 200px; top: 48px; width: 720px;">
+      <div class="window-titlebar" data-drag-handle>
+        <div class="titlebar-left">
+          <span class="titlebar-icon" aria-hidden="true">📑</span>
+          <h2 id="title-resume" class="window-title">Resume.pdf — Abha Dhandre</h2>
+        </div>
+        <div class="window-controls">
+          <button type="button" class="win-btn win-min" data-minimize="resume" aria-label="Minimize Résumé window"
+            title="Minimize">_</button>
+          <button type="button" class="win-btn win-max" data-maximize="resume" aria-label="Maximize Résumé window"
+            title="Maximize">□</button>
+          <button type="button" class="win-btn win-close" data-close="resume" aria-label="Close Résumé window"
+            title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="window-body">
+        <div class="resume-action-bar">
+          <div>
+            <strong class="resume-file-label">Abha_Dhandre_Resume_Updated.pdf</strong>
+            <span class="resume-file-sub">Updated resume • Ready to save or print</span>
+          </div>
+          <div class="resume-btn-group">
+            <a class="btn-primary-aero" href="./Abha_Dhandre_Resume_Updated.pdf"
+              download="Abha_Dhandre_Resume_Updated.pdf">
+              <span aria-hidden="true">⬇</span> Download PDF
+            </a>
+            <a class="btn-secondary-aero" href="./Abha_Dhandre_Resume_Updated.pdf" target="_blank"
+              rel="noopener noreferrer">
+              Open in New Tab ↗
+            </a>
+          </div>
+        </div>
+
+        <article class="resume-sheet" id="resume-content" aria-label="Interactive résumé preview"></article>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT WINDOW ==================== -->
+    <section id="win-contact" class="aero-window" data-window="contact" aria-labelledby="title-contact"
+      style="left: 280px; top: 68px; width: 640px;">
+      <div class="window-titlebar" data-drag-handle>
+        <div class="titlebar-left">
+          <span class="titlebar-icon" aria-hidden="true">✉️</span>
+          <h2 id="title-contact" class="window-title">Contact.msg — Direct Channels</h2>
+        </div>
+        <div class="window-controls">
+          <button type="button" class="win-btn win-min" data-minimize="contact" aria-label="Minimize Contact window"
+            title="Minimize">_</button>
+          <button type="button" class="win-btn win-max" data-maximize="contact" aria-label="Maximize Contact window"
+            title="Maximize">□</button>
+          <button type="button" class="win-btn win-close" data-close="contact" aria-label="Close Contact window"
+            title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="window-body" id="contact-content"></div>
+    </section>
+
+  </main>
+
+  <!-- Start Menu Drawer (Desktop) -->
+  <aside id="start-menu" class="start-menu" aria-label="Start menu" hidden>
+    <div class="start-banner" aria-hidden="true">
+      <span>AbhaOS <strong>7</strong></span>
+    </div>
+    <div class="start-columns">
+      <div class="start-programs">
+        <div class="start-section-label">Portfolio Windows</div>
+        <button type="button" class="start-item" data-open-window="welcome">
+          <span aria-hidden="true">☀</span> Welcome.exe
+        </button>
+        <button type="button" class="start-item" data-open-window="about">
+          <span aria-hidden="true">📄</span> About.txt
+        </button>
+        <button type="button" class="start-item" data-open-window="work">
+          <span aria-hidden="true">📁</span> Work &amp; Projects
+        </button>
+        <button type="button" class="start-item" data-open-window="resume">
+          <span aria-hidden="true">📑</span> Résumé Viewer
+        </button>
+        <button type="button" class="start-item" data-open-window="contact">
+          <span aria-hidden="true">✉️</span> Contact.msg
+        </button>
+      </div>
+
+      <div class="start-places">
+        <div class="start-user-card">
+          <strong>Abha Dhandre</strong>
+          <span>Nagpur, India</span>
+        </div>
+        <a class="start-link-btn" href="./Abha_Dhandre_Resume_Updated.pdf" download="Abha_Dhandre_Resume_Updated.pdf">
+          ⬇ Download Résumé PDF
+        </a>
+        <a class="start-link-btn" href="https://github.com/gloomingtwilight" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+        <a class="start-link-btn" href="https://www.linkedin.com/in/abha-dhandre-195b49316/" target="_blank"
+          rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Desktop Windows 7 Aero Taskbar -->
+  <footer class="taskbar" aria-label="Desktop taskbar">
+    <div class="taskbar-left">
+      <button type="button" id="start-btn" class="start-orb" aria-haspopup="true" aria-expanded="false"
+        aria-controls="start-menu" aria-label="Open Start menu">
+        <span class="orb-grid" aria-hidden="true">
+          <i class="q1"></i><i class="q2"></i>
+          <i class="q3"></i><i class="q4"></i>
+        </span>
+        <span class="start-word">Start</span>
+      </button>
+
+      <nav class="taskbar-tabs" aria-label="Open portfolio sections">
+        <button type="button" class="task-tab is-active" data-task-window="welcome">
+          <span aria-hidden="true">☀</span> Welcome
+        </button>
+        <button type="button" class="task-tab" data-task-window="about">
+          <span aria-hidden="true">📄</span> About
+        </button>
+        <button type="button" class="task-tab" data-task-window="work">
+          <span aria-hidden="true">📁</span> Work
+        </button>
+        <button type="button" class="task-tab" data-task-window="resume">
+          <span aria-hidden="true">📑</span> Résumé
+        </button>
+        <button type="button" class="task-tab" data-task-window="contact">
+          <span aria-hidden="true">✉️</span> Contact
+        </button>
+      </nav>
+    </div>
+
+    <div class="taskbar-tray">
+      <a class="tray-resume-link" href="./Abha_Dhandre_Resume_Updated.pdf" download="Abha_Dhandre_Resume_Updated.pdf"
+        title="Download Abha Dhandre's Résumé PDF">
+        Résumé PDF ↓
+      </a>
+      <div class="tray-clock" aria-label="Current local time">
+        <span id="clock-time">--:--</span>
+        <span id="clock-date">---</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/portfolio-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
