@@ -54,9 +54,9 @@ window.PORTFOLIO_DATA = {
       tags: ["Civic Tech", "Full-Stack", "Hackathon Winner"],
       repoUrl: "", // [Sample / Replace] Add your GitHub repository URL
       demoUrl: "", // [Sample / Replace] Add your live demo URL
-      screenshotNote:
-        "[Sample slot — Replace with a project screenshot, tech stack list, or architecture notes]",
-      isSample: false,
+      // screenshotNote:
+        // "[Sample slot — Replace with a project screenshot, tech stack list, or architecture notes]",
+      // isSample: false,
     },
     {
       id: "rakshavan",
@@ -68,9 +68,9 @@ window.PORTFOLIO_DATA = {
       tags: ["Environmental Tech", "Prototyping", "Hackathon Winner"],
       repoUrl: "", // [Sample / Replace] Add your GitHub repository URL
       demoUrl: "", // [Sample / Replace] Add your live demo URL
-      screenshotNote:
-        "[Sample slot — Replace with prototype screens, workflow diagram, or repo link]",
-      isSample: false,
+      // screenshotNote:
+        // "[Sample slot — Replace with prototype screens, workflow diagram, or repo link]",
+      // isSample: false,
     },
     // {
     //   id: "sample-project-3",
